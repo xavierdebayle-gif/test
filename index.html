@@ -1,0 +1,1871 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EURO HEAT PIPES SA - Analyse Financière & Sociale (2023-2025)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        space: {
+                            900: '#0B1120',
+                            800: '#1E293B',
+                            700: '#334155',
+                            500: '#3B82F6',
+                            400: '#60A5FA',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navigation / Header -->
+    <header class="bg-space-900 text-white sticky top-0 z-50 shadow-lg border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center py-4 gap-4">
+                <div class="flex items-center space-x-3">
+                    <div class="bg-blue-600 p-2.5 rounded-xl shadow-inner">
+                        <i class="fa-solid fa-satellite text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold tracking-tight flex items-center gap-2">
+                            EURO HEAT PIPES SA <span class="text-xs bg-blue-500/20 text-blue-300 border border-blue-500/30 px-2 py-0.5 rounded-full font-medium">BE 0474.521.723</span>
+                        </h1>
+                        <p class="text-xs text-slate-400">Rue de la Science 9, 1400 Nivelles • Comptes Annuels & Rapports de Gestion 2023 – 2025</p>
+                    </div>
+                </div>
+                
+                <!-- Navigation Tabs -->
+                <nav class="flex flex-wrap justify-center gap-1 bg-space-800 p-1 rounded-xl border border-slate-700">
+                    <button onclick="switchTab('synthese')" id="tab-synthese" class="tab-btn active px-3 py-1.5 rounded-lg text-sm font-medium transition-all bg-blue-600 text-white shadow">
+                        Synthèse & KPI
+                    </button>
+                    <button onclick="switchTab('resultats')" id="tab-resultats" class="tab-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-all text-slate-300 hover:text-white">
+                        Compte de Résultats
+                    </button>
+                    <button onclick="switchTab('bilan')" id="tab-bilan" class="tab-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-all text-slate-300 hover:text-white">
+                        Bilan & Structure
+                    </button>
+                    <button onclick="switchTab('social')" id="tab-social" class="tab-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-all text-slate-300 hover:text-white">
+                        Bilan Social
+                    </button>
+                    <button onclick="switchTab('gouvernance')" id="tab-gouvernance" class="tab-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-all text-slate-300 hover:text-white">
+                        Faits Marquants & R&D
+                    </button>
+                    <button onclick="switchTab('ajout')" id="tab-ajout" class="tab-btn px-3 py-1.5 rounded-lg text-sm font-medium transition-all text-emerald-300 hover:text-white flex items-center gap-1.5">
+                        <i class="fa-solid fa-plus-circle"></i> Saisie & Import
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+
+        <!-- SECTION 1: SYNTHÈSE & KPI -->
+        <section id="section-synthese" class="tab-content space-y-8">
+            
+            <!-- Banner Info -->
+            <div class="bg-gradient-to-r from-blue-900 via-space-800 to-slate-900 rounded-2xl p-6 text-white shadow-md flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-blue-300 bg-blue-950/60 px-3 py-1 rounded-full border border-blue-700/50">
+                        <i class="fa-solid fa-rocket"></i> Trajectoire de croissance spatiale
+                    </div>
+                    <h2 class="text-2xl font-bold">Redressement opérationnel et retour à la rentabilité (2023 - 2025)</h2>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Après une perte nette en 2023 (-93 k€), Euro Heat Pipes confirme son redressement en 2024 (+128 k€) et accélère fortement en 2025 avec un bénéfice net de <strong>457 k€</strong> (+257%), apurant ainsi l'ensemble de ses pertes reportées historiques.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-3 w-full lg:w-auto shrink-0">
+                    <div class="bg-white/10 backdrop-blur-sm p-3.5 rounded-xl border border-white/10 text-center">
+                        <div class="text-2xl font-bold text-blue-300">+200M</div>
+                        <div class="text-xs text-slate-300">Heures de vol cumulées</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm p-3.5 rounded-xl border border-white/10 text-center">
+                        <div class="text-2xl font-bold text-emerald-300">1 200+</div>
+                        <div class="text-xs text-slate-300">Produits lancés en 2025</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KPI Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- KPI 1: Activité Totale (Ventes + Variation encours) -->
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80 hover:shadow-md transition-shadow">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Production de l'exercice (70+71)</p>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-1">15,66 M€</h3>
+                        </div>
+                        <span class="bg-blue-50 text-blue-600 p-2.5 rounded-xl">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </span>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs">
+                        <span class="text-emerald-600 font-semibold bg-emerald-50 px-2 py-0.5 rounded-full flex items-center gap-1">
+                            <i class="fa-solid fa-arrow-up"></i> +14,2% vs 2024
+                        </span>
+                        <span class="text-slate-400 ml-2">2024: 13,71 M€ | 2023: 12,43 M€</span>
+                    </div>
+                </div>
+
+                <!-- KPI 2: Bénéfice d'exploitation (EBIT) -->
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80 hover:shadow-md transition-shadow">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Résultat d'Exploitation (EBIT)</p>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-1">1 053 k€</h3>
+                        </div>
+                        <span class="bg-indigo-50 text-indigo-600 p-2.5 rounded-xl">
+                            <i class="fa-solid fa-gears"></i>
+                        </span>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs">
+                        <span class="text-emerald-600 font-semibold bg-emerald-50 px-2 py-0.5 rounded-full flex items-center gap-1">
+                            <i class="fa-solid fa-arrow-up"></i> +100,3% vs 2024
+                        </span>
+                        <span class="text-slate-400 ml-2">2024: 526 k€ | 2023: 169 k€</span>
+                    </div>
+                </div>
+
+                <!-- KPI 3: Résultat Net -->
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80 hover:shadow-md transition-shadow">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Bénéfice Net (2025)</p>
+                            <h3 class="text-2xl font-bold text-emerald-600 mt-1">+457,3 k€</h3>
+                        </div>
+                        <span class="bg-emerald-50 text-emerald-600 p-2.5 rounded-xl">
+                            <i class="fa-solid fa-coins"></i>
+                        </span>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs">
+                        <span class="text-emerald-600 font-semibold bg-emerald-50 px-2 py-0.5 rounded-full flex items-center gap-1">
+                            <i class="fa-solid fa-arrow-up"></i> +257,4% vs 2024
+                        </span>
+                        <span class="text-slate-400 ml-2">2024: +128 k€ | 2023: -93 k€</span>
+                    </div>
+                </div>
+
+                <!-- KPI 4: Capitaux Propres -->
+                <div class="bg-white rounded-2xl p-5 shadow-sm border border-slate-200/80 hover:shadow-md transition-shadow">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Capitaux Propres</p>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-1">962,4 k€</h3>
+                        </div>
+                        <span class="bg-amber-50 text-amber-600 p-2.5 rounded-xl">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </span>
+                    </div>
+                    <div class="mt-4 flex items-center text-xs">
+                        <span class="text-emerald-600 font-semibold bg-emerald-50 px-2 py-0.5 rounded-full flex items-center gap-1">
+                            <i class="fa-solid fa-arrow-up"></i> +72,1% vs 2024
+                        </span>
+                        <span class="text-slate-400 ml-2">Réserve légale max atteinte (75k€)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row 1 -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Chart: Évolution Activité & Rentabilité -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80">
+                    <div class="flex justify-between items-center mb-4">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-900">Évolution de l'Activité & Rentabilité (2022–2025)</h3>
+                            <p class="text-xs text-slate-500">Comparaison du Chiffre d'affaires facturé (70) vs Variation d'encours (71) et Résultat Net</p>
+                        </div>
+                    </div>
+                    <div class="relative h-72 w-full">
+                        <canvas id="chartActivityProfit"></canvas>
+                    </div>
+                </div>
+
+                <!-- Chart: Ventilation par Ligne de Produits -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80">
+                    <div class="flex justify-between items-center mb-4">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-900">Chiffre d'Affaires Net par Ligne de Produits</h3>
+                            <p class="text-xs text-slate-500">Montée en puissance des Caloducs et transition vers Mechanical Systems</p>
+                        </div>
+                    </div>
+                    <div class="relative h-72 w-full">
+                        <canvas id="chartProductLines"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Row 2 -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Chart: Répartition Géographique -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80">
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Marchés Géographiques (CA Net)</h3>
+                    <p class="text-xs text-slate-500 mb-4">Percée du marché américain (Hors Europe) dès 2024 (Northrop Grumman, etc.)</p>
+                    <div class="relative h-64 w-full">
+                        <canvas id="chartGeo"></canvas>
+                    </div>
+                </div>
+
+                <!-- Chart: Structure du Bilan -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 lg:col-span-2">
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Évolution du Total Bilan & Trésorerie (2022–2025)</h3>
+                    <p class="text-xs text-slate-500 mb-4">Croissance des commandes en cours, acomptes reçus et maintien d'une trésorerie solide (~1,5 M€)</p>
+                    <div class="relative h-64 w-full">
+                        <canvas id="chartBalanceOverview"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: COMPTE DE RÉSULTATS DÉTAILLÉ -->
+        <section id="section-resultats" class="tab-content hidden space-y-6">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden">
+                <div class="p-6 border-b border-slate-200 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                    <div>
+                        <h2 class="text-lg font-bold text-slate-900">Compte de Résultats Comparatif (C-cap 4)</h2>
+                        <p class="text-xs text-slate-500">Montants exacts en Euros (€) issus des comptes annuels déposés à la BNB</p>
+                    </div>
+                    <span class="text-xs bg-slate-100 text-slate-600 px-3 py-1.5 rounded-lg font-medium">
+                        Certification Forvis Mazars : Opinion sans réserve (2023, 2024, 2025)
+                    </span>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-slate-100 text-slate-700 font-semibold border-b border-slate-200">
+                            <tr>
+                                <th class="py-3.5 px-4">Rubrique (Code BNB)</th>
+                                <th class="py-3.5 px-4 text-right">2023 (€)</th>
+                                <th class="py-3.5 px-4 text-right">2024 (€)</th>
+                                <th class="py-3.5 px-4 text-right">2025 (€)</th>
+                                <th class="py-3.5 px-4 text-right">Var. 24/25</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr class="bg-blue-50/40 font-semibold">
+                                <td class="py-3 px-4 text-slate-900">Ventes et prestations (70/76A)</td>
+                                <td class="py-3 px-4 text-right">13 372 094</td>
+                                <td class="py-3 px-4 text-right">14 438 151</td>
+                                <td class="py-3 px-4 text-right text-blue-700">16 219 510</td>
+                                <td class="py-3 px-4 text-right text-emerald-600">+12,3%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Chiffre d'affaires (70)</td>
+                                <td class="py-2.5 px-4 text-right">10 549 223</td>
+                                <td class="py-2.5 px-4 text-right">8 947 671</td>
+                                <td class="py-2.5 px-4 text-right font-medium">4 668 707</td>
+                                <td class="py-2.5 px-4 text-right text-amber-600">-47,8%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">En-cours & commandes en cours : augm./réd. (71)</td>
+                                <td class="py-2.5 px-4 text-right">1 885 170</td>
+                                <td class="py-2.5 px-4 text-right">4 766 143</td>
+                                <td class="py-2.5 px-4 text-right font-medium">10 994 933</td>
+                                <td class="py-2.5 px-4 text-right text-emerald-600">+130,7%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Production immobilisée (72)</td>
+                                <td class="py-2.5 px-4 text-right">135 563</td>
+                                <td class="py-2.5 px-4 text-right">52 049</td>
+                                <td class="py-2.5 px-4 text-right">0</td>
+                                <td class="py-2.5 px-4 text-right text-slate-400">-100%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Autres produits d'exploitation (74)</td>
+                                <td class="py-2.5 px-4 text-right">802 139</td>
+                                <td class="py-2.5 px-4 text-right">672 288</td>
+                                <td class="py-2.5 px-4 text-right">515 646</td>
+                                <td class="py-2.5 px-4 text-right text-slate-500">-23,3%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Produits d'exploitation non récurrents (76A)</td>
+                                <td class="py-2.5 px-4 text-right">0</td>
+                                <td class="py-2.5 px-4 text-right">0</td>
+                                <td class="py-2.5 px-4 text-right">40 224</td>
+                                <td class="py-2.5 px-4 text-right text-slate-400">-</td>
+                            </tr>
+                            <tr class="bg-slate-50 font-semibold">
+                                <td class="py-3 px-4 text-slate-900">Coût des ventes et des prestations (60/66A)</td>
+                                <td class="py-3 px-4 text-right">13 202 743</td>
+                                <td class="py-3 px-4 text-right">13 912 320</td>
+                                <td class="py-3 px-4 text-right">15 166 371</td>
+                                <td class="py-3 px-4 text-right text-slate-600">+9,0%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Approvisionnements et marchandises (60)</td>
+                                <td class="py-2.5 px-4 text-right">3 106 615</td>
+                                <td class="py-2.5 px-4 text-right">3 248 840</td>
+                                <td class="py-2.5 px-4 text-right">3 441 776</td>
+                                <td class="py-2.5 px-4 text-right">+5,9%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Services et biens divers (61)</td>
+                                <td class="py-2.5 px-4 text-right">2 141 119</td>
+                                <td class="py-2.5 px-4 text-right">2 390 002</td>
+                                <td class="py-2.5 px-4 text-right">2 545 462</td>
+                                <td class="py-2.5 px-4 text-right">+6,5%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Rémunérations, charges sociales et pensions (62)</td>
+                                <td class="py-2.5 px-4 text-right">7 153 883</td>
+                                <td class="py-2.5 px-4 text-right">7 051 178</td>
+                                <td class="py-2.5 px-4 text-right">7 876 472</td>
+                                <td class="py-2.5 px-4 text-right">+11,7%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Amortissements & réductions de valeur immo. (630)</td>
+                                <td class="py-2.5 px-4 text-right">736 596</td>
+                                <td class="py-2.5 px-4 text-right">766 317</td>
+                                <td class="py-2.5 px-4 text-right">803 674</td>
+                                <td class="py-2.5 px-4 text-right">+4,9%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Provisions pour risques et charges (635/8)</td>
+                                <td class="py-2.5 px-4 text-right">0</td>
+                                <td class="py-2.5 px-4 text-right">164 000</td>
+                                <td class="py-2.5 px-4 text-right">332 000</td>
+                                <td class="py-2.5 px-4 text-right">+102,4%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Autres charges & non récurrents (631/4, 640/8, 66A)</td>
+                                <td class="py-2.5 px-4 text-right">64 530</td>
+                                <td class="py-2.5 px-4 text-right">291 983</td>
+                                <td class="py-2.5 px-4 text-right">166 987</td>
+                                <td class="py-2.5 px-4 text-right">-42,8%</td>
+                            </tr>
+                            <tr class="bg-indigo-50/60 font-bold text-indigo-950 border-t-2 border-indigo-200">
+                                <td class="py-3.5 px-4">BÉNÉFICE D'EXPLOITATION (9901)</td>
+                                <td class="py-3.5 px-4 text-right">169 351</td>
+                                <td class="py-3.5 px-4 text-right">525 831</td>
+                                <td class="py-3.5 px-4 text-right text-indigo-700">1 053 139</td>
+                                <td class="py-3.5 px-4 text-right text-emerald-600">+100,3%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Produits financiers (75/76B)</td>
+                                <td class="py-2.5 px-4 text-right">60 887</td>
+                                <td class="py-2.5 px-4 text-right">55 544</td>
+                                <td class="py-2.5 px-4 text-right">66 863</td>
+                                <td class="py-2.5 px-4 text-right">+20,4%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Charges financières (65/66B)</td>
+                                <td class="py-2.5 px-4 text-right">-283 301</td>
+                                <td class="py-2.5 px-4 text-right">-408 591</td>
+                                <td class="py-2.5 px-4 text-right">-621 889</td>
+                                <td class="py-2.5 px-4 text-right text-rose-600">+52,2%</td>
+                            </tr>
+                            <tr class="font-medium bg-slate-50/70">
+                                <td class="py-2.5 px-4">Bénéfice (Perte) avant impôts (9903)</td>
+                                <td class="py-2.5 px-4 text-right text-rose-600">-53 062</td>
+                                <td class="py-2.5 px-4 text-right">172 784</td>
+                                <td class="py-2.5 px-4 text-right">498 112</td>
+                                <td class="py-2.5 px-4 text-right text-emerald-600">+188,3%</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Impôts sur le résultat (67/77)</td>
+                                <td class="py-2.5 px-4 text-right">-40 000</td>
+                                <td class="py-2.5 px-4 text-right">-44 852</td>
+                                <td class="py-2.5 px-4 text-right">-40 824</td>
+                                <td class="py-2.5 px-4 text-right">-9,0%</td>
+                            </tr>
+                            <tr class="bg-emerald-50 font-bold text-base border-t-2 border-emerald-200">
+                                <td class="py-4 px-4 text-slate-900">BÉNÉFICE (PERTE) DE L'EXERCICE (9904)</td>
+                                <td class="py-4 px-4 text-right text-rose-600">-93 062</td>
+                                <td class="py-4 px-4 text-right text-emerald-700">127 932</td>
+                                <td class="py-4 px-4 text-right text-emerald-700">457 288</td>
+                                <td class="py-4 px-4 text-right text-emerald-700">+257,4%</td>
+                            </tr>
+                            <tr class="text-xs text-slate-500 bg-slate-50">
+                                <td class="py-2.5 px-4">Résultat reporté après affectation (Code 14)</td>
+                                <td class="py-2.5 px-4 text-right text-rose-600">-492 558</td>
+                                <td class="py-2.5 px-4 text-right text-rose-600">-364 626</td>
+                                <td class="py-2.5 px-4 text-right text-emerald-600 font-semibold">+45 621</td>
+                                <td class="py-2.5 px-4 text-right">Apurement complet</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Note explicative sur le CA vs Encours -->
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-4 flex items-start gap-3">
+                <i class="fa-solid fa-circle-info text-blue-600 mt-1"></i>
+                <div class="text-xs text-blue-900 space-y-1">
+                    <p class="font-semibold">Note de lecture comptable (Reconnaissance des revenus sur contrats pluriannuels) :</p>
+                    <p>Les projets spatiaux d'EHP s'étendent sur plusieurs années. La baisse du chiffre d'affaires facturé en 2025 (4,67 M€) est largement compensée par la forte hausse des commandes en cours d'exécution (+10,99 M€, rubrique 71), portant la production globale de l'exercice à <strong>15,66 M€</strong> (+14%). Avant compensation avec les acomptes reçus, les encours bruts atteignent <strong>40,66 M€</strong> fin 2025 (contre 29,66 M€ en 2024 et 24,90 M€ en 2023).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: BILAN COMPARATIF -->
+        <section id="section-bilan" class="tab-content hidden space-y-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- ACTIF -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden">
+                    <div class="p-5 bg-slate-900 text-white flex justify-between items-center">
+                        <h3 class="font-bold">ACTIF DU BILAN (en €)</h3>
+                        <span class="text-xs text-slate-300">C-cap 3.1</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs sm:text-sm text-left">
+                            <thead class="bg-slate-100 text-slate-700 font-semibold border-b border-slate-200">
+                                <tr>
+                                    <th class="py-3 px-4">Postes d'Actif</th>
+                                    <th class="py-3 px-3 text-right">2023</th>
+                                    <th class="py-3 px-3 text-right">2024</th>
+                                    <th class="py-3 px-4 text-right">2025</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr class="font-semibold bg-slate-50">
+                                    <td class="py-2.5 px-4">ACTIFS IMMOBILISÉS (21/28)</td>
+                                    <td class="py-2.5 px-3 text-right">4 560 947</td>
+                                    <td class="py-2.5 px-3 text-right">4 011 432</td>
+                                    <td class="py-2.5 px-4 text-right">3 863 975</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Immobilisations incorporelles (R&D)</td>
+                                    <td class="py-2 px-3 text-right">1 149 438</td>
+                                    <td class="py-2 px-3 text-right">1 009 703</td>
+                                    <td class="py-2 px-4 text-right">1 054 646</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Immobilisations corporelles</td>
+                                    <td class="py-2 px-3 text-right">3 390 249</td>
+                                    <td class="py-2 px-3 text-right">2 980 469</td>
+                                    <td class="py-2 px-4 text-right">2 805 581</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Immobilisations financières</td>
+                                    <td class="py-2 px-3 text-right">21 260</td>
+                                    <td class="py-2 px-3 text-right">21 260</td>
+                                    <td class="py-2 px-4 text-right">3 748</td>
+                                </tr>
+                                <tr class="font-semibold bg-slate-50">
+                                    <td class="py-2.5 px-4">ACTIFS CIRCULANTS (29/58)</td>
+                                    <td class="py-2.5 px-3 text-right">8 608 694</td>
+                                    <td class="py-2.5 px-3 text-right">12 874 769</td>
+                                    <td class="py-2.5 px-4 text-right">14 667 611</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Stocks (Approvisionnements)</td>
+                                    <td class="py-2 px-3 text-right">569 445</td>
+                                    <td class="py-2 px-3 text-right">535 172</td>
+                                    <td class="py-2 px-4 text-right">1 256 716</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Commandes en cours (nettes)</td>
+                                    <td class="py-2 px-3 text-right">3 792 424</td>
+                                    <td class="py-2 px-3 text-right">6 324 468</td>
+                                    <td class="py-2 px-4 text-right">6 218 403</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Créances à un an au plus</td>
+                                    <td class="py-2 px-3 text-right">3 916 432</td>
+                                    <td class="py-2 px-3 text-right">4 490 277</td>
+                                    <td class="py-2 px-4 text-right">5 639 293</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Valeurs disponibles (Trésorerie)</td>
+                                    <td class="py-2 px-3 text-right">312 968</td>
+                                    <td class="py-2 px-3 text-right">1 461 717</td>
+                                    <td class="py-2 px-4 text-right font-medium text-emerald-700">1 538 985</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Comptes de régularisation</td>
+                                    <td class="py-2 px-3 text-right">17 425</td>
+                                    <td class="py-2 px-3 text-right">63 135</td>
+                                    <td class="py-2 px-4 text-right">14 215</td>
+                                </tr>
+                                <tr class="bg-blue-50 font-bold text-blue-950 border-t-2 border-blue-200">
+                                    <td class="py-3.5 px-4">TOTAL DE L'ACTIF</td>
+                                    <td class="py-3.5 px-3 text-right">13 169 641</td>
+                                    <td class="py-3.5 px-3 text-right">16 886 201</td>
+                                    <td class="py-3.5 px-4 text-right">18 531 587</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- PASSIF -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden">
+                    <div class="p-5 bg-slate-900 text-white flex justify-between items-center">
+                        <h3 class="font-bold">PASSIF DU BILAN (en €)</h3>
+                        <span class="text-xs text-slate-300">C-cap 3.2</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-xs sm:text-sm text-left">
+                            <thead class="bg-slate-100 text-slate-700 font-semibold border-b border-slate-200">
+                                <tr>
+                                    <th class="py-3 px-4">Postes de Passif</th>
+                                    <th class="py-3 px-3 text-right">2023</th>
+                                    <th class="py-3 px-3 text-right">2024</th>
+                                    <th class="py-3 px-4 text-right">2025</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr class="font-semibold bg-slate-50">
+                                    <td class="py-2.5 px-4">CAPITAUX PROPRES (10/15)</td>
+                                    <td class="py-2.5 px-3 text-right">485 200</td>
+                                    <td class="py-2.5 px-3 text-right">559 132</td>
+                                    <td class="py-2.5 px-4 text-right text-emerald-700">962 421</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Capital souscrit (7 500 actions)</td>
+                                    <td class="py-2 px-3 text-right">750 000</td>
+                                    <td class="py-2 px-3 text-right">750 000</td>
+                                    <td class="py-2 px-4 text-right">750 000</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Réserve légale</td>
+                                    <td class="py-2 px-3 text-right">27 958</td>
+                                    <td class="py-2 px-3 text-right">27 958</td>
+                                    <td class="py-2 px-4 text-right">75 000</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Bénéfice (Perte) reporté(e)</td>
+                                    <td class="py-2 px-3 text-right text-rose-600">-492 558</td>
+                                    <td class="py-2 px-3 text-right text-rose-600">-364 626</td>
+                                    <td class="py-2 px-4 text-right text-emerald-600 font-medium">45 621</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Subsides en capital</td>
+                                    <td class="py-2 px-3 text-right">199 800</td>
+                                    <td class="py-2 px-3 text-right">145 800</td>
+                                    <td class="py-2 px-4 text-right">91 800</td>
+                                </tr>
+                                <tr class="font-semibold bg-slate-50">
+                                    <td class="py-2.5 px-4">PROVISIONS RISQUES & CHARGES (16)</td>
+                                    <td class="py-2.5 px-3 text-right">0</td>
+                                    <td class="py-2.5 px-3 text-right">164 000</td>
+                                    <td class="py-2.5 px-4 text-right">496 000</td>
+                                </tr>
+                                <tr class="font-semibold bg-slate-50">
+                                    <td class="py-2.5 px-4">DETTES (17/49)</td>
+                                    <td class="py-2.5 px-3 text-right">12 684 441</td>
+                                    <td class="py-2.5 px-3 text-right">16 163 069</td>
+                                    <td class="py-2.5 px-4 text-right">17 073 166</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Dettes à +1 an (Emprunts subord. & leasing)</td>
+                                    <td class="py-2 px-3 text-right">5 135 634</td>
+                                    <td class="py-2 px-3 text-right">7 591 050</td>
+                                    <td class="py-2 px-4 text-right">7 070 000</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Dettes financières à ≤1 an (42/43)</td>
+                                    <td class="py-2 px-3 text-right">1 061 469</td>
+                                    <td class="py-2 px-3 text-right">44 584</td>
+                                    <td class="py-2 px-4 text-right">521 050</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Fournisseurs (44)</td>
+                                    <td class="py-2 px-3 text-right">2 046 296</td>
+                                    <td class="py-2 px-3 text-right">2 654 888</td>
+                                    <td class="py-2 px-4 text-right">2 299 572</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Acomptes reçus sur commandes (46)</td>
+                                    <td class="py-2 px-3 text-right">2 017 451</td>
+                                    <td class="py-2 px-3 text-right">3 350 193</td>
+                                    <td class="py-2 px-4 text-right">5 993 461</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Dettes fiscales, salariales & sociales (45)</td>
+                                    <td class="py-2 px-3 text-right">2 283 274</td>
+                                    <td class="py-2 px-3 text-right">2 381 240</td>
+                                    <td class="py-2 px-4 text-right">1 186 340</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-2 px-4 pl-7 text-slate-600">Comptes de régularisation (492/3)</td>
+                                    <td class="py-2 px-3 text-right">140 317</td>
+                                    <td class="py-2 px-3 text-right">141 114</td>
+                                    <td class="py-2 px-4 text-right">2 742</td>
+                                </tr>
+                                <tr class="bg-blue-50 font-bold text-blue-950 border-t-2 border-blue-200">
+                                    <td class="py-3.5 px-4">TOTAL DU PASSIF</td>
+                                    <td class="py-3.5 px-3 text-right">13 169 641</td>
+                                    <td class="py-3.5 px-3 text-right">16 886 201</td>
+                                    <td class="py-3.5 px-4 text-right">18 531 587</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Actionnariat & Structure du Capital -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80">
+                <h3 class="text-base font-bold text-slate-900 mb-4">Structure de l'Actionnariat & Financement (Capital : 750 000 € - 7 500 actions)</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                    <div class="space-y-3">
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center">
+                            <div>
+                                <span class="text-xs font-bold text-blue-600 uppercase">Actionnaire Majoritaire (51%)</span>
+                                <h4 class="font-bold text-slate-900">Airbus Defence and Space SAS</h4>
+                                <p class="text-xs text-slate-500">Toulouse, France • 3 825 actions (Catégorie I)</p>
+                            </div>
+                            <div class="text-xl font-bold text-blue-600">51%</div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex justify-between items-center">
+                            <div>
+                                <span class="text-xs font-bold text-amber-600 uppercase">Actionnaire Régional (49%)</span>
+                                <h4 class="font-bold text-slate-900">Wallonie Entreprendre SA</h4>
+                                <p class="text-xs text-slate-500">Liège, Belgique • 3 675 actions (Catégorie II)</p>
+                            </div>
+                            <div class="text-xl font-bold text-amber-600">49%</div>
+                        </div>
+                    </div>
+                    <div class="text-xs text-slate-600 space-y-2 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <h4 class="font-bold text-slate-800 text-sm">Soutien financier des actionnaires :</h4>
+                        <p>• <strong>Emprunts subordonnés (Code 170) :</strong> Portés de 5,07 M€ (2023) à 7,57 M€ (2024) suite au pacte d'actionnaires finançant l'industrialisation de la ligne caloducs. En 2025, 7,07 M€ restent à +1 an et 500 k€ passent à échéance dans l'année (remboursement en 2026).</p>
+                        <p>• <strong>Apurement fiscal (Code 450/3) :</strong> Les dettes fiscales (853 k€ en 2024, 967 k€ en 2023) ont été intégralement apurées en 2025 (solde de 27,5 k€ d'impôts estimés).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: BILAN SOCIAL -->
+        <section id="section-social" class="tab-content hidden space-y-6">
+            <!-- Social KPIs -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200/80">
+                    <p class="text-xs font-semibold text-slate-500 uppercase">Effectif Clôture (2025)</p>
+                    <div class="flex items-baseline gap-2 mt-1">
+                        <h3 class="text-2xl font-bold text-slate-900">95 pers.</h3>
+                        <span class="text-xs text-slate-500">(91,6 ETP)</span>
+                    </div>
+                    <p class="text-xs text-emerald-600 mt-2 font-medium">82 temps plein • 13 temps partiel (100% CDI)</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200/80">
+                    <p class="text-xs font-semibold text-slate-500 uppercase">Effectif Moyen (ETP)</p>
+                    <div class="flex items-baseline gap-2 mt-1">
+                        <h3 class="text-2xl font-bold text-slate-900">89,5 ETP</h3>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2">2024: 86,0 ETP • 2023: 90,8 ETP</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200/80">
+                    <p class="text-xs font-semibold text-slate-500 uppercase">Heures Prestées (2025)</p>
+                    <div class="flex items-baseline gap-2 mt-1">
+                        <h3 class="text-2xl font-bold text-slate-900">140 075 h</h3>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2">2024: 135 065 h • 2023: 144 101 h</p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-200/80">
+                    <p class="text-xs font-semibold text-slate-500 uppercase">Masse Salariale (2025)</p>
+                    <div class="flex items-baseline gap-2 mt-1">
+                        <h3 class="text-2xl font-bold text-slate-900">7,88 M€</h3>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2">Coût moyen / ETP : ~88 005 € / an</p>
+                </div>
+            </div>
+
+            <!-- Social Charts -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80">
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Évolution des Effectifs (ETP) & Répartition H/F</h3>
+                    <p class="text-xs text-slate-500 mb-4">Moyenne annuelle en équivalents temps plein (Code 1003)</p>
+                    <div class="relative h-64 w-full">
+                        <canvas id="chartSocialHeadcount"></canvas>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80">
+                    <h3 class="text-base font-bold text-slate-900 mb-1">Flux de Personnel (Entrées vs Sorties en ETP)</h3>
+                    <p class="text-xs text-slate-500 mb-4">Reprise dynamique des recrutements en 2025 (22,8 ETP entrés pour 15,9 ETP sortis)</p>
+                    <div class="relative h-64 w-full">
+                        <canvas id="chartSocialTurnover"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tableau détaillé Bilan Social -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200/80 overflow-hidden">
+                <div class="p-5 border-b border-slate-200">
+                    <h3 class="font-bold text-slate-900">Indicateurs Sociaux & Formation (C-cap 10)</h3>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-slate-100 text-slate-700 font-semibold">
+                            <tr>
+                                <th class="py-3 px-4">Indicateur</th>
+                                <th class="py-3 px-4 text-right">2023</th>
+                                <th class="py-3 px-4 text-right">2024</th>
+                                <th class="py-3 px-4 text-right">2025</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr>
+                                <td class="py-2.5 px-4 font-medium">Effectif moyen total (ETP)</td>
+                                <td class="py-2.5 px-4 text-right">90,8</td>
+                                <td class="py-2.5 px-4 text-right">86,0</td>
+                                <td class="py-2.5 px-4 text-right font-semibold">89,5</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 pl-8 text-slate-600">Dont Hommes (ETP) / Femmes (ETP)</td>
+                                <td class="py-2.5 px-4 text-right">74,1 H / 16,7 F</td>
+                                <td class="py-2.5 px-4 text-right">69,1 H / 16,9 F</td>
+                                <td class="py-2.5 px-4 text-right">71,3 H / 18,2 F</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 font-medium">Personnel intérimaire (ETP moyen / Coût)</td>
+                                <td class="py-2.5 px-4 text-right">1,9 ETP (129 279 €)</td>
+                                <td class="py-2.5 px-4 text-right">0,5 ETP (56 234 €)</td>
+                                <td class="py-2.5 px-4 text-right">2,1 ETP (291 399 €)</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 font-medium">Entrées / Sorties (en ETP)</td>
+                                <td class="py-2.5 px-4 text-right">+18,6 / -19,2</td>
+                                <td class="py-2.5 px-4 text-right">+11,9 / -15,7</td>
+                                <td class="py-2.5 px-4 text-right text-emerald-600 font-medium">+22,8 / -15,9</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 font-medium">Heures de formation suivies (Formelle + Informelle + Initiale)</td>
+                                <td class="py-2.5 px-4 text-right">2 323 h</td>
+                                <td class="py-2.5 px-4 text-right">1 294 h</td>
+                                <td class="py-2.5 px-4 text-right">231 h</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 px-4 font-medium">Budget formation (Coût net / brut)</td>
+                                <td class="py-2.5 px-4 text-right">228 405 €</td>
+                                <td class="py-2.5 px-4 text-right">15 060 €</td>
+                                <td class="py-2.5 px-4 text-right">17 618 €</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: FAITS MARQUANTS, R&D & GOUVERNANCE -->
+        <section id="section-gouvernance" class="tab-content hidden space-y-6">
+            
+            <!-- Timeline des faits marquants -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80">
+                <h2 class="text-lg font-bold text-slate-900 mb-6 flex items-center gap-2">
+                    <i class="fa-solid fa-timeline text-blue-600"></i> Chronologie Stratégique & Opérationnelle (2023 – 2026)
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- 2023 -->
+                    <div class="border border-slate-200 rounded-xl p-5 bg-slate-50/50 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-slate-800 text-white text-xs font-bold px-3 py-1 rounded-full">Exercice 2023</span>
+                            <span class="text-xs text-rose-600 font-semibold">Résultat : -93 k€</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900">Extension & Structuration</h3>
+                        <ul class="text-xs text-slate-600 space-y-2 list-disc pl-4">
+                            <li>Déménagement dans le nouveau bâtiment administratif (avril 2023) et poursuite de la construction de l'usine.</li>
+                            <li>Croissance de 15% de l'activité portée par les caloducs et systèmes déployables.</li>
+                            <li>Impact de l'inflation énergétique et des indexations salariales (+11%).</li>
+                            <li>Démission de F. Rousseau et nomination de K. Schmidts (Airbus) au CA.</li>
+                        </ul>
+                    </div>
+
+                    <!-- 2024 -->
+                    <div class="border border-blue-200 rounded-xl p-5 bg-blue-50/30 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">Exercice 2024</span>
+                            <span class="text-xs text-emerald-600 font-semibold">Résultat : +128 k€</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900">Inflexion & Percée USA</h3>
+                        <ul class="text-xs text-slate-600 space-y-2 list-disc pl-4">
+                            <li>Achèvement de l'extension : entrée dans la nouvelle salle blanche, usinage et magasin (juin 2024).</li>
+                            <li>Premiers contrats et livraisons de caloducs aux USA (<strong>Northrop Grumman</strong>), contrats <strong>AURORA (MDA)</strong> et relance <strong>ONEWEB GEN1</strong>.</li>
+                            <li>Décalages planning sur <strong>ONESAT</strong> (Airbus D&S) entraînant du chômage temporaire au Q2 et une renégociation des contrats.</li>
+                            <li>Nouveau pacte d'actionnaires et financement de l'industrialisation caloducs (+2,5 M€ prêt subordonné).</li>
+                        </ul>
+                    </div>
+
+                    <!-- 2025 -->
+                    <div class="border border-emerald-200 rounded-xl p-5 bg-emerald-50/30 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full">Exercice 2025</span>
+                            <span class="text-xs text-emerald-700 font-semibold">Résultat : +457 k€</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900">Maturité & Accélération</h3>
+                        <ul class="text-xs text-slate-600 space-y-2 list-disc pl-4">
+                            <li><strong>14 lancements spatiaux</strong> réussis avec plus de 1 200 produits EHP embarqués et franchissement des 200M d'heures de vol.</li>
+                            <li>Signature d'un <strong>Cooperation Agreement</strong> avec un partenaire américain pour l'ouverture mutuelle des marchés.</li>
+                            <li>Évolution de la ligne <em>Deployable Systems</em> vers <em>Mechanical Systems</em> avec un contrat majeur imminent.</li>
+                            <li>Lancement du projet de nouvel ERP (Go-Live le 05/01/2026) et avis positif de BELSPO sur la roadmap R&D 2025-2030.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- R&D et Gouvernance -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Axes R&D -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 space-y-4">
+                    <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-flask text-indigo-600"></i> Axes de Recherche & Développement (Roadmap 2025-2030)
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <div class="font-bold text-slate-800 mb-1">Constellations & IRIS²</div>
+                            <p class="text-slate-600">Prime sur le système déployable « Thermal Flap » pour IRIS² et industrialisation haute cadence pour méga-constellations.</p>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <div class="font-bold text-slate-800 mb-1">In-Orbit Services & Lune</div>
+                            <p class="text-slate-600">Développement d'un bras déployable pour services en orbite et lancement des activités pour applications lunaires.</p>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <div class="font-bold text-slate-800 mb-1">Fabrication Additive</div>
+                            <p class="text-slate-600">Systèmes thermiques intégrés (boîtiers électroniques, plans focaux) basés sur l'impression 3D métal.</p>
+                        </div>
+                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
+                            <div class="font-bold text-slate-800 mb-1">Nouvelles Technologies</div>
+                            <p class="text-slate-600">Élargissement de gamme (Dual bore, matériaux à changement de phase PCM, capsules et véhicules spatiaux).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Conseil d'Administration & Risques -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 space-y-4">
+                    <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+                        <i class="fa-solid fa-users-gear text-slate-700"></i> Gouvernance (au 31/12/2025) & Facteurs de Risque
+                    </h3>
+                    <div class="text-xs text-slate-600 space-y-2">
+                        <p><strong>Président du CA :</strong> Wallonie Entreprendre SA (repr. Alexis Van Lede)</p>
+                        <p><strong>Administrateurs :</strong> Adriana Sampaio (nommée le 04/09/2025 en remplacement de Klaus Schmidts), Andrew Walker (nommé le 21/11/2024 en remplacement de Laurent Ounougha), Frank Pohlemann, Sparaxis SA (repr. Colin Loyens), Passion4Excellence BV (repr. Paul Ryckaert, indépendant).</p>
+                        <p><strong>Commissaire :</strong> Forvis Mazars Réviseurs d'Entreprises SRL (repr. Anne-Laure Jacques en 2025, Philippe Gossart en 2023-2024).</p>
+                    </div>
+                    <div class="p-3.5 bg-amber-50 border border-amber-200 rounded-xl text-xs text-amber-900 space-y-1">
+                        <div class="font-bold flex items-center gap-1.5">
+                            <i class="fa-solid fa-triangle-exclamation text-amber-600"></i> Contexte Géopolitique & Douanier (Post-clôture 2025)
+                        </div>
+                        <p>Exposition aux droits de douane US tempérée par les contrats en <strong>Incoterms DAP</strong> (risque douanier porté par le client), des codes douaniers confirmés à 0% et la priorité donnée par le marché aux délais courts. Énergie sécurisée par contrats fixes face aux tensions au Moyen-Orient.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: AJOUTER DES DONNÉES -->
+        <section id="section-ajout" class="tab-content hidden space-y-6">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Formulaire d'ajout d'un nouvel exercice -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/80 lg:col-span-2 space-y-5">
+                    <div class="flex justify-between items-start border-b border-slate-100 pb-4">
+                        <div>
+                            <h2 class="text-lg font-bold text-slate-900 flex items-center gap-2">
+                                <i class="fa-solid fa-database text-blue-600"></i> Ajouter un nouvel exercice financier & social
+                            </h2>
+                            <p class="text-xs text-slate-500 mt-1">Les nouvelles données s'ajouteront automatiquement aux graphiques et aux tableaux comparatifs.</p>
+                        </div>
+                        <button type="button" onclick="resetCustomData()" class="text-xs text-rose-600 hover:text-rose-700 bg-rose-50 hover:bg-rose-100 px-3 py-1.5 rounded-lg font-medium transition-colors">
+                            <i class="fa-solid fa-rotate-left mr-1"></i> Réinitialiser les ajouts
+                        </button>
+                    </div>
+
+                    <form id="formAddYear" onsubmit="handleAddYearData(event)" class="space-y-5">
+                        <!-- Année & Résultats -->
+                        <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Exercice (Année) *</label>
+                                <input type="number" id="inp-year" required min="2000" max="2100" placeholder="ex: 2026" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">CA Facturé (70) [k€] *</label>
+                                <input type="number" step="0.01" id="inp-ca" required placeholder="ex: 12500" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Var. Encours (71) [k€] *</label>
+                                <input type="number" step="0.01" id="inp-encours" required placeholder="ex: 4200" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Résultat d'expl. (EBIT) [k€] *</label>
+                                <input type="number" step="0.01" id="inp-ebit" required placeholder="ex: 1350" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                        </div>
+
+                        <!-- Résultat Net, Bilan, Cash, Capitaux propres -->
+                        <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Résultat Net [k€] *</label>
+                                <input type="number" step="0.01" id="inp-net" required placeholder="ex: 680" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Total Bilan [k€] *</label>
+                                <input type="number" step="0.01" id="inp-bilan" required placeholder="ex: 19800" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Capitaux Propres [k€] *</label>
+                                <input type="number" step="0.01" id="inp-cp" required placeholder="ex: 1642" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-700 mb-1">Trésorerie / Cash [k€] *</label>
+                                <input type="number" step="0.01" id="inp-cash" required placeholder="ex: 1850" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                        </div>
+
+                        <!-- Ventilation Produits & Géo -->
+                        <div class="pt-2 border-t border-slate-100">
+                            <p class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-3">Ventilation Chiffre d'Affaires & Social (Optionnel)</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+                                <div>
+                                    <label class="block text-xs font-medium text-slate-600 mb-1">CA Caloducs & Autres [k€]</label>
+                                    <input type="number" step="0.01" id="inp-prod-caloducs" placeholder="0" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-medium text-slate-600 mb-1">CA Mechanical/Dépl. [k€]</label>
+                                    <input type="number" step="0.01" id="inp-prod-depl" placeholder="0" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-medium text-slate-600 mb-1">CA Europe (incl. BE) [k€]</label>
+                                    <input type="number" step="0.01" id="inp-geo-eu" placeholder="0" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-medium text-slate-600 mb-1">CA Hors Europe (USA) [k€]</label>
+                                    <input type="number" step="0.01" id="inp-geo-noneu" placeholder="0" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Données Sociales -->
+                        <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
+                            <div>
+                                <label class="block text-xs font-medium text-slate-600 mb-1">Effectif Hommes (ETP)</label>
+                                <input type="number" step="0.1" id="inp-etp-h" placeholder="ex: 75.0" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-600 mb-1">Effectif Femmes (ETP)</label>
+                                <input type="number" step="0.1" id="inp-etp-f" placeholder="ex: 20.0" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-600 mb-1">Acomptes reçus (46) [k€]</label>
+                                <input type="number" step="0.01" id="inp-acomptes" placeholder="ex: 6200" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none">
+                            </div>
+                            <div class="flex items-end">
+                                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2.5 px-4 rounded-xl shadow-sm transition-colors flex items-center justify-center gap-2 text-sm">
+                                    <i class="fa-solid fa-check"></i> Enregistrer l'exercice
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Zone de notification -->
+                    <div id="feedback-banner" class="hidden p-3.5 rounded-xl text-xs font-medium"></div>
+
+                    <!-- Module d'importation de fichier (JSON / CSV) -->
+                    <div class="pt-5 border-t border-slate-200 space-y-4">
+                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+                            <div>
+                                <h3 class="text-sm font-bold text-slate-900 flex items-center gap-2">
+                                    <i class="fa-solid fa-file-import text-emerald-600"></i> Importer ou coller des données (CSV / Excel / JSON)
+                                </h3>
+                                <p class="text-xs text-slate-500">Sélectionnez un fichier, glissez-le ci-dessous ou collez directement vos lignes CSV/JSON.</p>
+                            </div>
+                            <div class="flex gap-2">
+                                <button type="button" onclick="downloadTemplate('csv')" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1.5 rounded-lg font-medium transition-colors">
+                                    <i class="fa-solid fa-download mr-1"></i> Modèle CSV
+                                </button>
+                                <button type="button" onclick="downloadTemplate('json')" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1.5 rounded-lg font-medium transition-colors">
+                                    <i class="fa-solid fa-download mr-1"></i> Modèle JSON
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Zone de glisser-déposer & sélection de fichier -->
+                        <div id="drop-zone" onclick="document.getElementById('inp-file-import').click()" ondragover="handleDragOver(event)" ondragleave="handleDragLeave(event)" ondrop="handleFileDrop(event)" class="flex flex-col items-center justify-center w-full p-5 border-2 border-dashed border-slate-300 hover:border-blue-500 rounded-xl bg-slate-50/70 hover:bg-blue-50/30 cursor-pointer transition-colors">
+                            <i class="fa-solid fa-cloud-arrow-up text-2xl text-blue-500 mb-1.5"></i>
+                            <span class="text-xs font-semibold text-slate-700">Cliquez ici pour parcourir ou glissez-déposez un fichier (.csv, .json, .txt)</span>
+                            <span class="text-[11px] text-slate-400 mt-0.5 text-center">Colonnes : year;ca;encours;ebit;net;bilan;cp;cash;prodCaloducs;prodDepl;geoEu;geoNonEu;etpH;etpF;acomptes</span>
+                            <input type="file" id="inp-file-import" accept=".json,.csv,.txt,text/csv,application/json" onchange="handleFileImport(event)" class="hidden">
+                        </div>
+
+                        <!-- Zone de copier-coller direct (alternative si la fenêtre fichier est bloquée) -->
+                        <div class="space-y-2 bg-slate-50 p-4 rounded-xl border border-slate-200/80">
+                            <div class="flex justify-between items-center">
+                                <label for="inp-paste-data" class="text-xs font-semibold text-slate-700">Ou collez directement le contenu CSV / Excel / JSON :</label>
+                                <button type="button" onclick="fillSampleCsv()" class="text-[11px] text-blue-600 hover:underline font-medium">
+                                    Insérer un exemple CSV 2026
+                                </button>
+                            </div>
+                            <textarea id="inp-paste-data" rows="3" placeholder="year;ca;encours;ebit;net;bilan;cp;cash&#10;2026;12500;4200;1350;680;19800;1642;1850" class="w-full px-3 py-2 text-xs font-mono border border-slate-300 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none bg-white"></textarea>
+                            <div class="flex justify-end">
+                                <button type="button" onclick="handlePasteImport()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2 px-4 rounded-xl text-xs shadow-sm transition-colors flex items-center gap-1.5">
+                                    <i class="fa-solid fa-file-circle-check"></i> Importer le texte collé
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        // Gestion du Glisser-Déposer (Drag & Drop)
+        function handleDragOver(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            document.getElementById('drop-zone').classList.add('border-blue-500', 'bg-blue-50/50');
+        }
+
+        function handleDragLeave(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            document.getElementById('drop-zone').classList.remove('border-blue-500', 'bg-blue-50/50');
+        }
+
+        function handleFileDrop(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            document.getElementById('drop-zone').classList.remove('border-blue-500', 'bg-blue-50/50');
+            const files = e.dataTransfer && e.dataTransfer.files;
+            if (files && files.length > 0) {
+                processImportedFile(files[0]);
+            }
+        }
+
+        // Gestion de l'importation de fichier JSON ou CSV
+        function handleFileImport(e) {
+            const file = e.target.files && e.target.files[0];
+            if (!file) return;
+            processImportedFile(file);
+            e.target.value = '';
+        }
+
+        function processImportedFile(file) {
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+                parseAndImportRawText(evt.target.result, file.name);
+            };
+            reader.onerror = function() {
+                showFeedback("Impossible de lire le fichier sélectionné.", 'error');
+            };
+            reader.readAsText(file, 'UTF-8');
+        }
+
+        // Importation depuis la zone de copier-coller
+        function handlePasteImport() {
+            const raw = document.getElementById('inp-paste-data').value;
+            if (!raw || !raw.trim()) {
+                showFeedback("Veuillez coller des données CSV ou JSON avant de cliquer sur Importer.", 'error');
+                return;
+            }
+            parseAndImportRawText(raw, 'texte collé');
+        }
+
+        function fillSampleCsv() {
+            document.getElementById('inp-paste-data').value =
+                "year;ca;encours;ebit;net;bilan;cp;cash;prodCaloducs;prodDepl;geoEu;geoNonEu;etpH;etpF;acomptes\n" +
+                "2026;12500;4200;1350;680;19800;1642;1850;9500;3000;8500;4000;75.0;20.0;6200";
+        }
+
+        // Analyseur universel CSV / TSV / JSON
+        function parseAndImportRawText(rawText, sourceLabel) {
+            try {
+                const content = rawText.replace(/^\uFEFF/, '').trim();
+                let importedEntries = [];
+
+                if (content.startsWith('{') || content.startsWith('[')) {
+                    const parsed = JSON.parse(content);
+                    importedEntries = Array.isArray(parsed) ? parsed : [parsed];
+                } else {
+                    const lines = content.split(/\r?\n/).filter(l => l.trim().length > 0);
+                    if (lines.length < 2) {
+                        throw new Error("Format invalide : il faut une ligne d'en-tête et au moins une ligne de valeurs.");
+                    }
+                    // Détection automatique du séparateur (; , ou tabulation Excel)
+                    let sep = ',';
+                    if (lines[0].includes(';')) sep = ';';
+                    else if (lines[0].includes('\t')) sep = '\t';
+
+                    // Normalisation des noms de colonnes (accepte français et anglais)
+                    const headerMap = {
+                        'annee': 'year', 'année': 'year', 'exercice': 'year', 'year': 'year',
+                        'ca': 'ca', 'chiffre_affaires': 'ca',
+                        'encours': 'encours', 'var_encours': 'encours',
+                        'ebit': 'ebit', 'resultat_exploitation': 'ebit',
+                        'net': 'net', 'resultat_net': 'net',
+                        'bilan': 'bilan', 'total_bilan': 'bilan',
+                        'cp': 'cp', 'capitaux_propres': 'cp',
+                        'cash': 'cash', 'tresorerie': 'cash',
+                        'prodcaloducs': 'prodCaloducs', 'caloducs': 'prodCaloducs',
+                        'proddepl': 'prodDepl', 'deployables': 'prodDepl',
+                        'geoeu': 'geoEu', 'europe': 'geoEu',
+                        'geononeu': 'geoNonEu', 'hors_europe': 'geoNonEu', 'usa': 'geoNonEu',
+                        'etph': 'etpH', 'hommes': 'etpH',
+                        'etpf': 'etpF', 'femmes': 'etpF',
+                        'acomptes': 'acomptes'
+                    };
+
+                    const headers = lines[0].split(sep).map(h => {
+                        const clean = h.trim().replace(/^["']|["']$/g, '').toLowerCase();
+                        return headerMap[clean] || h.trim().replace(/^["']|["']$/g, '');
+                    });
+
+                    for (let i = 1; i < lines.length; i++) {
+                        const vals = lines[i].split(sep).map(v => v.trim().replace(/^["']|["']$/g, '').replace(/\s/g, '').replace(',', '.'));
+                        const obj = {};
+                        headers.forEach((h, idx) => {
+                            obj[h] = vals[idx];
+                        });
+                        if (obj.year) importedEntries.push(obj);
+                    }
+                }
+
+                if (importedEntries.length === 0) {
+                    throw new Error("Aucune ligne valide détectée (vérifiez la colonne 'year' ou 'annee').");
+                }
+
+                upsertCustomYears(importedEntries);
+                refreshDashboard();
+                showFeedback(`${importedEntries.length} exercice(s) importé(s) avec succès depuis ${sourceLabel} !`, 'success');
+            } catch (err) {
+                showFeedback(`Erreur lors de l'importation : ${err.message}`, 'error');
+            }
+        }
+
+        function loadFromStorage(key) {
+            try {
+                const raw = localStorage.getItem(key);
+                if (raw !== null) {
+                    const parsed = JSON.parse(raw);
+                    if (key === STORAGE_KEY_YEARS) memoryYears = parsed;
+                    if (key === STORAGE_KEY_NOTES) memoryNotes = parsed;
+                    return parsed;
+                }
+            } catch (e) {
+                console.warn('Lecture localStorage impossible, utilisation de la mémoire :', e);
+            }
+            return key === STORAGE_KEY_YEARS ? memoryYears : memoryNotes;
+        }
+
+        // Données de base historiques (2022 - 2025)
+        const baseData = {
+            years: ['2022', '2023', '2024', '2025'],
+            ca: [4490.3, 10549.2, 8947.7, 4668.7],
+            encours: [6327.0, 1885.2, 4766.1, 10994.9],
+            ebit: [-250.8, 169.4, 525.8, 1053.1],
+            net: [-455.6, -93.1, 127.9, 457.3],
+            prodCaloducs: [1524.7, 4636.6, 6493.3, 4313.3],
+            prodDepl: [917.0, 5909.1, 483.4, 355.4],
+            prodTherm: [2048.6, 3.5, 1968.4, 0],
+            geoBe: [394.6, 192.9, 0, 0],
+            geoEu: [3832.3, 10261.8, 6202.0, 3267.6],
+            geoNonEu: [263.4, 94.6, 2743.2, 1401.1],
+            bilan: [12250.0, 13169.6, 16886.2, 18531.6],
+            acomptes: [2068.2, 2017.5, 3350.2, 5993.5],
+            cash: [614.5, 313.0, 1461.7, 1539.0],
+            etpH: [74.4, 74.1, 69.1, 71.3],
+            etpF: [16.6, 16.7, 16.9, 18.2]
+        };
+
+        // Gestion de la navigation entre les onglets
+        function switchTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(section => {
+                section.classList.add('hidden');
+            });
+
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white', 'shadow', 'active');
+                if (btn.id === 'tab-ajout') {
+                    btn.classList.add('text-emerald-300');
+                } else {
+                    btn.classList.add('text-slate-300');
+                }
+            });
+
+            const targetSection = document.getElementById('section-' + tabName);
+            if (targetSection) targetSection.classList.remove('hidden');
+
+            const activeBtn = document.getElementById('tab-' + tabName);
+            if (activeBtn) {
+                activeBtn.classList.remove('text-slate-300', 'text-emerald-300');
+                activeBtn.classList.add('bg-blue-600', 'text-white', 'shadow', 'active');
+            }
+        }
+
+        // Récupérer les exercices ajoutés
+        function getCustomYears() {
+            return loadFromStorage(STORAGE_KEY_YEARS) || [];
+        }
+
+        // Fusionner un ou plusieurs exercices dans la liste
+        function upsertCustomYears(entries) {
+            let customYears = [...getCustomYears()];
+            entries.forEach(entry => {
+                if (!entry || !entry.year) return;
+                const yearStr = String(entry.year).trim();
+                const normalized = {
+                    year: yearStr,
+                    ca: parseFloat(entry.ca) || 0,
+                    encours: parseFloat(entry.encours) || 0,
+                    ebit: parseFloat(entry.ebit) || 0,
+                    net: parseFloat(entry.net) || 0,
+                    bilan: parseFloat(entry.bilan) || 0,
+                    cp: parseFloat(entry.cp) || 0,
+                    cash: parseFloat(entry.cash) || 0,
+                    prodCaloducs: parseFloat(entry.prodCaloducs) || 0,
+                    prodDepl: parseFloat(entry.prodDepl) || 0,
+                    geoEu: parseFloat(entry.geoEu) || 0,
+                    geoNonEu: parseFloat(entry.geoNonEu) || 0,
+                    etpH: parseFloat(entry.etpH) || 0,
+                    etpF: parseFloat(entry.etpF) || 0,
+                    acomptes: parseFloat(entry.acomptes) || 0
+                };
+                const existingIdx = customYears.findIndex(item => item.year === yearStr);
+                if (existingIdx > -1) {
+                    customYears[existingIdx] = normalized;
+                } else {
+                    customYears.push(normalized);
+                }
+            });
+            customYears.sort((a, b) => parseInt(a.year, 10) - parseInt(b.year, 10));
+            saveToStorage(STORAGE_KEY_YEARS, customYears);
+        }
+
+        // Ajouter un nouvel exercice via le formulaire
+        function handleAddYearData(e) {
+            e.preventDefault();
+            const yearStr = document.getElementById('inp-year').value.trim();
+            if (!yearStr) return;
+
+            upsertCustomYears([{
+                year: yearStr,
+                ca: document.getElementById('inp-ca').value,
+                encours: document.getElementById('inp-encours').value,
+                ebit: document.getElementById('inp-ebit').value,
+                net: document.getElementById('inp-net').value,
+                bilan: document.getElementById('inp-bilan').value,
+                cp: document.getElementById('inp-cp').value,
+                cash: document.getElementById('inp-cash').value,
+                prodCaloducs: document.getElementById('inp-prod-caloducs').value,
+                prodDepl: document.getElementById('inp-prod-depl').value,
+                geoEu: document.getElementById('inp-geo-eu').value,
+                geoNonEu: document.getElementById('inp-geo-noneu').value,
+                etpH: document.getElementById('inp-etp-h').value,
+                etpF: document.getElementById('inp-etp-f').value,
+                acomptes: document.getElementById('inp-acomptes').value
+            }]);
+
+            document.getElementById('formAddYear').reset();
+            showFeedback(`Les données de l'exercice ${yearStr} ont été enregistrées et intégrées aux graphiques et tableaux !`, 'success');
+            refreshDashboard();
+        }
+
+        // Gestion de l'importation de fichier JSON ou CSV
+        function handleFileImport(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+                try {
+                    const content = evt.target.result.trim();
+                    let importedEntries = [];
+
+                    if (file.name.toLowerCase().endsWith('.json')) {
+                        const parsed = JSON.parse(content);
+                        importedEntries = Array.isArray(parsed) ? parsed : [parsed];
+                    } else {
+                        // Analyse CSV (séparateur virgule ou point-virgule)
+                        const lines = content.split(/\r?\n/).filter(l => l.trim().length > 0);
+                        if (lines.length < 2) throw new Error("Le fichier CSV doit contenir une ligne d'en-tête et au moins une ligne de données.");
+                        const sep = lines[0].includes(';') ? ';' : ',';
+                        const headers = lines[0].split(sep).map(h => h.trim().replace(/^["']|["']$/g, ''));
+
+                        for (let i = 1; i < lines.length; i++) {
+                            const vals = lines[i].split(sep).map(v => v.trim().replace(/^["']|["']$/g, '').replace(',', '.'));
+                            const obj = {};
+                            headers.forEach((h, idx) => {
+                                obj[h] = vals[idx];
+                            });
+                            if (obj.year) importedEntries.push(obj);
+                        }
+                    }
+
+                    if (importedEntries.length === 0) {
+                        throw new Error("Aucune donnée valide trouvée (vérifiez la présence du champ 'year').");
+                    }
+
+                    upsertCustomYears(importedEntries);
+                    refreshDashboard();
+                    showFeedback(`${importedEntries.length} exercice(s) importé(s) avec succès depuis "${file.name}" !`, 'success');
+                } catch (err) {
+                    showFeedback(`Erreur lors de l'importation : ${err.message}`, 'error');
+                } finally {
+                    e.target.value = '';
+                }
+            };
+            reader.readAsText(file, 'UTF-8');
+        }
+
+        // Télécharger un fichier modèle prêt à remplir
+        function downloadTemplate(format) {
+            let content = '';
+            let mime = '';
+            let filename = '';
+
+            if (format === 'json') {
+                content = JSON.stringify([
+                    {
+                        year: "2026",
+                        ca: 12500,
+                        encours: 4200,
+                        ebit: 1350,
+                        net: 680,
+                        bilan: 19800,
+                        cp: 1642,
+                        cash: 1850,
+                        prodCaloducs: 9500,
+                        prodDepl: 3000,
+                        geoEu: 8500,
+                        geoNonEu: 4000,
+                        etpH: 75.0,
+                        etpF: 20.0,
+                        acomptes: 6200
+                    }
+                ], null, 2);
+                mime = 'application/json;charset=utf-8';
+                filename = 'modele_import_ehp.json';
+            } else {
+                content = 'year;ca;encours;ebit;net;bilan;cp;cash;prodCaloducs;prodDepl;geoEu;geoNonEu;etpH;etpF;acomptes\n2026;12500;4200;1350;680;19800;1642;1850;9500;3000;8500;4000;75.0;20.0;6200';
+                mime = 'text/csv;charset=utf-8';
+                filename = 'modele_import_ehp.csv';
+            }
+
+            const blob = new Blob([content], { type: mime });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // Supprimer un exercice personnalisé
+        function deleteCustomYear(yearStr) {
+            let customYears = getCustomYears().filter(item => item.year !== yearStr);
+            saveToStorage(STORAGE_KEY_YEARS, customYears);
+            refreshDashboard();
+        }
+
+        // Réinitialiser toutes les données ajoutées
+        function resetCustomData() {
+            saveToStorage(STORAGE_KEY_YEARS, []);
+            saveToStorage(STORAGE_KEY_NOTES, []);
+            showFeedback("Toutes les données personnalisées ont été effacées.", 'info');
+            refreshDashboard();
+        }
+
+        // Gestion des notes libres
+        function handleAddNote(e) {
+            e.preventDefault();
+            const title = document.getElementById('inp-note-title').value.trim();
+            const desc = document.getElementById('inp-note-desc').value.trim();
+            if (!title || !desc) return;
+
+            let notes = [...(loadFromStorage(STORAGE_KEY_NOTES) || [])];
+            notes.unshift({ id: Date.now(), title, desc, date: new Date().toLocaleDateString('fr-BE') });
+            saveToStorage(STORAGE_KEY_NOTES, notes);
+            document.getElementById('inp-note-title').value = '';
+            document.getElementById('inp-note-desc').value = '';
+            renderNotes();
+        }
+
+        function deleteNote(id) {
+            let notes = (loadFromStorage(STORAGE_KEY_NOTES) || []).filter(n => n.id !== id);
+            saveToStorage(STORAGE_KEY_NOTES, notes);
+            renderNotes();
+        }
+
+        function renderNotes() {
+            const container = document.getElementById('custom-notes-list');
+            const notes = loadFromStorage(STORAGE_KEY_NOTES) || [];
+            if (notes.length === 0) {
+                container.innerHTML = '<p class="text-xs text-slate-400 italic">Aucune note personnalisée ajoutée.</p>';
+                return;
+            }
+            container.innerHTML = notes.map(n => `
+                <div class="p-3 bg-amber-50/60 border border-amber-200/80 rounded-xl relative group">
+                    <button onclick="deleteNote(${n.id})" class="absolute top-2 right-2 text-slate-400 hover:text-rose-600 text-xs" title="Supprimer">
+                        <i class="fa-solid fa-trash"></i>
+                    </button>
+                    <div class="text-xs font-bold text-slate-800 pr-5">${n.title}</div>
+                    <p class="text-xs text-slate-600 mt-1">${n.desc}</p>
+                    <div class="text-[10px] text-slate-400 mt-1">Ajouté le ${n.date}</div>
+                </div>
+            `).join('');
+        }
+
+        function showFeedback(msg, type) {
+            const banner = document.getElementById('feedback-banner');
+            banner.textContent = msg;
+            let style = 'bg-blue-50 text-blue-800 border border-blue-200';
+            if (type === 'success') style = 'bg-emerald-50 text-emerald-800 border border-emerald-200';
+            if (type === 'error') style = 'bg-rose-50 text-rose-800 border border-rose-200';
+            banner.className = 'p-3.5 rounded-xl text-xs font-medium ' + style;
+            banner.classList.remove('hidden');
+            setTimeout(() => banner.classList.add('hidden'), 6000);
+        }
+
+        // Fusionner les données de base et les données ajoutées, puis mettre à jour l'interface
+        function refreshDashboard() {
+            const customYears = getCustomYears();
+            
+            // Afficher la liste des exercices personnalisés
+            const yearsListEl = document.getElementById('custom-years-list');
+            if (customYears.length === 0) {
+                yearsListEl.innerHTML = '<p class="text-slate-400 italic">Aucun exercice supplémentaire saisi.</p>';
+            } else {
+                yearsListEl.innerHTML = customYears.map(item => `
+                    <div class="flex justify-between items-center p-2.5 bg-slate-50 rounded-lg border border-slate-200">
+                        <div>
+                            <span class="font-bold text-slate-800">Exercice ${item.year}</span>
+                            <span class="text-slate-500 ml-2">Prod: ${(item.ca + item.encours).toLocaleString('fr-BE')} k€ | Net: ${item.net.toLocaleString('fr-BE')} k€</span>
+                        </div>
+                        <button onclick="deleteCustomYear('${item.year}')" class="text-rose-500 hover:text-rose-700 px-2 py-1" title="Supprimer">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+                    </div>
+                `).join('');
+            }
+
+            // Construire les séries combinées pour les graphiques
+            const merged = {
+                years: [...baseData.years],
+                ca: [...baseData.ca],
+                encours: [...baseData.encours],
+                ebit: [...baseData.ebit],
+                net: [...baseData.net],
+                prodCaloducs: [...baseData.prodCaloducs],
+                prodDepl: [...baseData.prodDepl],
+                prodTherm: [...baseData.prodTherm],
+                geoBe: [...baseData.geoBe],
+                geoEu: [...baseData.geoEu],
+                geoNonEu: [...baseData.geoNonEu],
+                bilan: [...baseData.bilan],
+                acomptes: [...baseData.acomptes],
+                cash: [...baseData.cash],
+                etpH: [...baseData.etpH],
+                etpF: [...baseData.etpF]
+            };
+
+            customYears.forEach(c => {
+                merged.years.push(c.year);
+                merged.ca.push(c.ca);
+                merged.encours.push(c.encours);
+                merged.ebit.push(c.ebit);
+                merged.net.push(c.net);
+                merged.prodCaloducs.push(c.prodCaloducs || c.ca);
+                merged.prodDepl.push(c.prodDepl || 0);
+                merged.prodTherm.push(0);
+                merged.geoBe.push(0);
+                merged.geoEu.push(c.geoEu || c.ca);
+                merged.geoNonEu.push(c.geoNonEu || 0);
+                merged.bilan.push(c.bilan);
+                merged.acomptes.push(c.acomptes || 0);
+                merged.cash.push(c.cash);
+                merged.etpH.push(c.etpH || 0);
+                merged.etpF.push(c.etpF || 0);
+            });
+
+            // Mettre à jour les graphiques existants
+            if (charts.activity) {
+                charts.activity.data.labels = merged.years;
+                charts.activity.data.datasets[0].data = merged.ca;
+                charts.activity.data.datasets[1].data = merged.encours;
+                charts.activity.data.datasets[2].data = merged.ebit;
+                charts.activity.data.datasets[3].data = merged.net;
+                charts.activity.update();
+            }
+            if (charts.products) {
+                charts.products.data.labels = merged.years;
+                charts.products.data.datasets[0].data = merged.prodCaloducs;
+                charts.products.data.datasets[1].data = merged.prodDepl;
+                charts.products.data.datasets[2].data = merged.prodTherm;
+                charts.products.update();
+            }
+            if (charts.geo) {
+                charts.geo.data.labels = merged.years;
+                charts.geo.data.datasets[0].data = merged.geoBe;
+                charts.geo.data.datasets[1].data = merged.geoEu;
+                charts.geo.data.datasets[2].data = merged.geoNonEu;
+                charts.geo.update();
+            }
+            if (charts.balance) {
+                charts.balance.data.labels = merged.years;
+                charts.balance.data.datasets[0].data = merged.bilan;
+                charts.balance.data.datasets[1].data = merged.acomptes;
+                charts.balance.data.datasets[2].data = merged.cash;
+                charts.balance.update();
+            }
+            if (charts.headcount) {
+                charts.headcount.data.labels = merged.years;
+                charts.headcount.data.datasets[0].data = merged.etpH;
+                charts.headcount.data.datasets[1].data = merged.etpF;
+                charts.headcount.update();
+            }
+
+            // Mettre à jour dynamiquement les colonnes dans les tableaux HTML
+            updateTablesColumns(customYears);
+            renderNotes();
+        }
+
+        function updateTablesColumns(customYears) {
+            // Nettoyer les colonnes dynamiques précédentes
+            document.querySelectorAll('.dynamic-col').forEach(el => el.remove());
+
+            if (customYears.length === 0) return;
+
+            // 1. Tableau Compte de Résultats
+            const resTable = document.querySelector('#section-resultats table');
+            if (resTable) {
+                const theadRow = resTable.querySelector('thead tr');
+                const varHeader = theadRow.lastElementChild;
+                customYears.forEach(c => {
+                    const th = document.createElement('th');
+                    th.className = 'py-3.5 px-4 text-right text-blue-700 dynamic-col';
+                    th.textContent = `${c.year} (€)`;
+                    theadRow.insertBefore(th, varHeader);
+                });
+
+                const rows = resTable.querySelectorAll('tbody tr');
+                rows.forEach((tr, idx) => {
+                    const lastCell = tr.lastElementChild;
+                    customYears.forEach(c => {
+                        const td = document.createElement('td');
+                        td.className = 'py-2.5 px-4 text-right font-medium text-blue-700 dynamic-col';
+                        let val = '-';
+                        if (idx === 0) val = ((c.ca + c.encours) * 1000).toLocaleString('fr-BE');
+                        else if (idx === 1) val = (c.ca * 1000).toLocaleString('fr-BE');
+                        else if (idx === 2) val = (c.encours * 1000).toLocaleString('fr-BE');
+                        else if (idx === 13) val = (c.ebit * 1000).toLocaleString('fr-BE');
+                        else if (idx === 18) val = (c.net * 1000).toLocaleString('fr-BE');
+                        td.textContent = val;
+                        tr.insertBefore(td, lastCell);
+                    });
+                });
+            }
+
+            // 2. Tableaux Bilan (Actif & Passif)
+            const bilanTables = document.querySelectorAll('#section-bilan table');
+            bilanTables.forEach((tbl, tIdx) => {
+                const theadRow = tbl.querySelector('thead tr');
+                customYears.forEach(c => {
+                    const th = document.createElement('th');
+                    th.className = 'py-3 px-3 text-right text-blue-700 dynamic-col';
+                    th.textContent = c.year;
+                    theadRow.appendChild(th);
+                });
+
+                const rows = tbl.querySelectorAll('tbody tr');
+                rows.forEach((tr, rIdx) => {
+                    customYears.forEach(c => {
+                        const td = document.createElement('td');
+                        td.className = 'py-2 px-3 text-right font-medium text-blue-700 dynamic-col';
+                        let val = '-';
+                        if (tIdx === 0) { // Actif
+                            if (rIdx === 8) val = (c.cash * 1000).toLocaleString('fr-BE');
+                            if (rIdx === 10) val = (c.bilan * 1000).toLocaleString('fr-BE');
+                        } else { // Passif
+                            if (rIdx === 0) val = (c.cp * 1000).toLocaleString('fr-BE');
+                            if (rIdx === 10) val = ((c.acomptes || 0) * 1000).toLocaleString('fr-BE');
+                            if (rIdx === 13) val = (c.bilan * 1000).toLocaleString('fr-BE');
+                        }
+                        td.textContent = val;
+                        tr.appendChild(td);
+                    });
+                });
+            });
+
+            // 3. Tableau Bilan Social
+            const socialTable = document.querySelector('#section-social table');
+            if (socialTable) {
+                const theadRow = socialTable.querySelector('thead tr');
+                customYears.forEach(c => {
+                    const th = document.createElement('th');
+                    th.className = 'py-3 px-4 text-right text-blue-700 dynamic-col';
+                    th.textContent = c.year;
+                    theadRow.appendChild(th);
+                });
+
+                const rows = socialTable.querySelectorAll('tbody tr');
+                rows.forEach((tr, rIdx) => {
+                    customYears.forEach(c => {
+                        const td = document.createElement('td');
+                        td.className = 'py-2.5 px-4 text-right font-medium text-blue-700 dynamic-col';
+                        let val = '-';
+                        const totalEtp = (c.etpH || 0) + (c.etpF || 0);
+                        if (rIdx === 0 && totalEtp > 0) val = totalEtp.toFixed(1).replace('.', ',');
+                        if (rIdx === 1 && totalEtp > 0) val = `${(c.etpH || 0).toFixed(1).replace('.', ',')} H / ${(c.etpF || 0).toFixed(1).replace('.', ',')} F`;
+                        td.textContent = val;
+                        tr.appendChild(td);
+                    });
+                });
+            }
+        }
+
+        // Configuration globale Chart.js
+        Chart.defaults.font.family = "'Inter', sans-serif";
+        Chart.defaults.color = '#64748B';
+
+        window.onload = function() {
+            // 1. Graphique Activité & Rentabilité (2022 - 2025)
+            const ctxActivity = document.getElementById('chartActivityProfit').getContext('2d');
+            charts.activity = new Chart(ctxActivity, {
+                type: 'bar',
+                data: {
+                    labels: [...baseData.years],
+                    datasets: [
+                        {
+                            label: "Chiffre d'affaires facturé (Code 70)",
+                            data: [...baseData.ca],
+                            backgroundColor: '#3B82F6',
+                            borderRadius: 6,
+                            stack: 'Stack 0'
+                        },
+                        {
+                            label: 'Variation commandes en cours (Code 71)',
+                            data: [...baseData.encours],
+                            backgroundColor: '#93C5FD',
+                            borderRadius: 6,
+                            stack: 'Stack 0'
+                        },
+                        {
+                            label: "Résultat d'exploitation / EBIT (k€)",
+                            data: [...baseData.ebit],
+                            type: 'line',
+                            borderColor: '#4F46E5',
+                            backgroundColor: '#4F46E5',
+                            borderWidth: 3,
+                            tension: 0.3,
+                            yAxisID: 'y1'
+                        },
+                        {
+                            label: 'Résultat Net (k€)',
+                            data: [...baseData.net],
+                            type: 'line',
+                            borderColor: '#10B981',
+                            backgroundColor: '#10B981',
+                            borderWidth: 3,
+                            tension: 0.3,
+                            yAxisID: 'y1'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    scales: {
+                        y: {
+                            type: 'linear',
+                            position: 'left',
+                            title: { display: true, text: 'Production (k€)' },
+                            grid: { color: '#F1F5F9' }
+                        },
+                        y1: {
+                            type: 'linear',
+                            position: 'right',
+                            title: { display: true, text: 'Résultats (k€)' },
+                            grid: { drawOnChartArea: false }
+                        },
+                        x: { grid: { display: false } }
+                    }
+                }
+            });
+
+            // 2. Graphique Ventilation par Ligne de Produits (CA Net)
+            const ctxProducts = document.getElementById('chartProductLines').getContext('2d');
+            charts.products = new Chart(ctxProducts, {
+                type: 'bar',
+                data: {
+                    labels: [...baseData.years],
+                    datasets: [
+                        {
+                            label: 'Caloducs & Autres',
+                            data: [...baseData.prodCaloducs],
+                            backgroundColor: '#2563EB',
+                            borderRadius: 6
+                        },
+                        {
+                            label: 'Systèmes Déployables',
+                            data: [...baseData.prodDepl],
+                            backgroundColor: '#F59E0B',
+                            borderRadius: 6
+                        },
+                        {
+                            label: 'Systèmes Thermiques',
+                            data: [...baseData.prodTherm],
+                            backgroundColor: '#10B981',
+                            borderRadius: 6
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { stacked: true, grid: { display: false } },
+                        y: { stacked: true, title: { display: true, text: 'CA Net (k€)' }, grid: { color: '#F1F5F9' } }
+                    }
+                }
+            });
+
+            // 3. Graphique Répartition Géographique
+            const ctxGeo = document.getElementById('chartGeo').getContext('2d');
+            charts.geo = new Chart(ctxGeo, {
+                type: 'bar',
+                data: {
+                    labels: [...baseData.years],
+                    datasets: [
+                        {
+                            label: 'Belgique',
+                            data: [...baseData.geoBe],
+                            backgroundColor: '#64748B'
+                        },
+                        {
+                            label: 'Europe (hors BE)',
+                            data: [...baseData.geoEu],
+                            backgroundColor: '#3B82F6'
+                        },
+                        {
+                            label: 'Hors Europe (USA, etc.)',
+                            data: [...baseData.geoNonEu],
+                            backgroundColor: '#10B981'
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { stacked: true, grid: { display: false } },
+                        y: { stacked: true, title: { display: true, text: 'CA Net (k€)' }, grid: { color: '#F1F5F9' } }
+                    }
+                }
+            });
+
+            // 4. Graphique Bilan & Trésorerie
+            const ctxBalance = document.getElementById('chartBalanceOverview').getContext('2d');
+            charts.balance = new Chart(ctxBalance, {
+                type: 'line',
+                data: {
+                    labels: [...baseData.years],
+                    datasets: [
+                        {
+                            label: 'Total Bilan (k€)',
+                            data: [...baseData.bilan],
+                            borderColor: '#0F172A',
+                            backgroundColor: 'rgba(15, 23, 42, 0.08)',
+                            fill: true,
+                            borderWidth: 3,
+                            tension: 0.3
+                        },
+                        {
+                            label: 'Acomptes reçus sur commandes (k€)',
+                            data: [...baseData.acomptes],
+                            borderColor: '#3B82F6',
+                            borderWidth: 2.5,
+                            tension: 0.3
+                        },
+                        {
+                            label: 'Valeurs disponibles / Cash (k€)',
+                            data: [...baseData.cash],
+                            borderColor: '#10B981',
+                            borderWidth: 2.5,
+                            tension: 0.3
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: { title: { display: true, text: 'Montant (k€)' }, grid: { color: '#F1F5F9' } },
+                        x: { grid: { display: false } }
+                    }
+                }
+            });
+
+            // 5. Graphique Social : Effectifs H/F
+            const ctxHeadcount = document.getElementById('chartSocialHeadcount').getContext('2d');
+            charts.headcount = new Chart(ctxHeadcount, {
+                type: 'bar',
+                data: {
+                    labels: [...baseData.years],
+                    datasets: [
+                        {
+                            label: 'Hommes (ETP)',
+                            data: [...baseData.etpH],
+                            backgroundColor: '#3B82F6',
+                            borderRadius: 4
+                        },
+                        {
+                            label: 'Femmes (ETP)',
+                            data: [...baseData.etpF],
+                            backgroundColor: '#EC4899',
+                            borderRadius: 4
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { stacked: true, grid: { display: false } },
+                        y: { stacked: true, title: { display: true, text: 'Effectif moyen (ETP)' }, grid: { color: '#F1F5F9' } }
+                    }
+                }
+            });
+
+            // 6. Graphique Social : Entrées / Sorties
+            const ctxTurnover = document.getElementById('chartSocialTurnover').getContext('2d');
+            charts.turnover = new Chart(ctxTurnover, {
+                type: 'bar',
+                data: {
+                    labels: ['2023', '2024', '2025'],
+                    datasets: [
+                        {
+                            label: 'Entrées (ETP)',
+                            data: [18.6, 11.9, 22.8],
+                            backgroundColor: '#10B981',
+                            borderRadius: 6
+                        },
+                        {
+                            label: 'Sorties (ETP)',
+                            data: [19.2, 15.7, 15.9],
+                            backgroundColor: '#F43F5E',
+                            borderRadius: 6
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: { title: { display: true, text: 'Mouvements (ETP)' }, grid: { color: '#F1F5F9' } },
+                        x: { grid: { display: false } }
+                    }
+                }
+            });
+
+            // Charger les éventuelles données déjà sauvegardées
+            refreshDashboard();
+        };
+    </script>
+</body>
+</html>
